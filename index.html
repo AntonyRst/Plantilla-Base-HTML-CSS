@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sabor Marino - Restaurant & Cevichería</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <!-- ============================================================
+       1. HEADER + NAV  (sección 2 de la guía, fila 1)
+       Requisito: logo o nombre del sitio + menú con enlaces internos
+       a las demás secciones (anclas #).
+  ============================================================= -->
+  <header>
+    <p class="logo">Sabor Marino</p>
+    <nav>
+      <ul>
+        <li><a href="#hero">Inicio</a></li>
+        <li><a href="#sobre-mi">Nosotros</a></li>
+        <li><a href="#habilidades">Especialidades</a></li>
+        <li><a href="#portafolio">Menú</a></li>
+        <li><a href="#contacto">Reservas</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ==========================================================
+         2. HERO / PRESENTACIÓN  (sección 2 de la guía, fila 2)
+         Requisito: h1, frase breve de presentación y un botón/enlace
+         destacado (CTA). Candidato ideal para el degradado
+         (sección 12) y para position: fixed en el header (sección 10).
+    =========================================================== -->
+    <section id="hero">
+      <h1>Lo mejor del mar directo a tu mesa</h1>
+      <p>Mariscos frescos, recetas tradicionales y la autenticidad del sazón costeño en cada platillo.</p>
+      <a href="#contacto" class="boton">Reserva tu mesa</a>
+    </section>
+
+    <!-- ==========================================================
+         3. SOBRE MÍ / NOSOTROS  (sección 2 de la guía, fila 3)
+         Requisito: texto de presentación (2-3 párrafos) + una imagen.
+    =========================================================== -->
+    <section id="sobre-mi">
+      <h2>Nuestra Historia</h2>
+      <img src="img/restaurant.jpg" alt="Interior del restaurante Sabor Marino">
+      <p>Fundado con la pasión de ofrecer la mejor gastronomía marina, seleccionamos diariamente los insumos más frescos del puerto para garantizar una experiencia culinaria inolvidable.</p>
+      <p>Nuestro equipo de chefs combina técnicas tradicionales con toques de autor, manteniendo siempre la esencia y el sabor auténtico del océano.</p>
+    </section>
+
+    <!-- ==========================================================
+         4. HABILIDADES / SERVICIOS  (sección 2 de la guía, fila 4)
+         Requisito: mínimo 4 tarjetas, cada una con ícono/imagen,
+         título y descripción breve. Esta es la sección sugerida
+         para practicar el modelo de caja (sección 7 de la guía):
+         define aquí width, padding, border y margin en la clase
+         .tarjeta.
+    =========================================================== -->
+    <section id="habilidades">
+      <h2>Nuestros Servicios</h2>
+
+      <article class="tarjeta">
+        <img src="img/pescado.jpg" alt="Ícono de pesca fresca">
+        <h3>Pesca del Día</h3>
+        <p>Garantizamos ingredientes frescos seleccionados cada mañana de pescadores locales.</p>
+      </article>
+
+      <article class="tarjeta">
+        <img src="img/images02.jpg" alt="Ícono de cocina de autor">
+        <h3>Sazón de Autor</h3>
+        <p>Recetas exclusivas que resaltan los sabores naturales de nuestros mariscos.</p>
+      </article>
+
+      <article class="tarjeta">
+        <img src="img/images03.jpg" alt="Ícono de vista al mar">
+        <h3>Vista al Mar</h3>
+        <p>Disfruta de tus platillos en una ubicación privilegiada frente a la costa.</p>
+      </article>
+
+      <article class="tarjeta">
+        <img src="img/images.jpg" alt="Ícono de eventos especiales">
+        <h3>Eventos Privados</h3>
+        <p>Espacios reservados para reuniones familiares, banquetes y celebraciones.</p>
+      </article>
+    </section>
+
+    <!-- ==========================================================
+         5. PORTAFOLIO / PRODUCTOS  (sección 2 de la guía, fila 5)
+         Requisito: mínimo 3 tarjetas con imagen, título y descripción.
+    =========================================================== -->
+    <section id="portafolio">
+      <h2>Platillos Estrella</h2>
+
+      <article class="tarjeta">
+        <img src="img/Ceviche Mixto.jpg" alt="Plato de Ceviche Mixto">
+        <h3>Ceviche Mixto</h3>
+        <p>Pesca del día macerada en limón, acompañado de pulpo, camote y choclo.</p>
+      </article>
+
+      <article class="tarjeta">
+        <img src="img/arroz-mariscos.jpg" alt="Plato de Arroz con Mariscos">
+        <h3>Arroz con Mariscos</h3>
+        <p>Arroz sazonado al ají amarillo con calamares, langostinos y conchas de abanico.</p>
+      </article>
+
+      <article class="tarjeta">
+        <img src="img/pescado-frito.jpg" alt="Plato de Pescado Entero Frito">
+        <h3>Pescado Frito</h3>
+        <p>Pescado entero crocante servido con yucas doradas y salsa criolla.</p>
+      </article>
+    </section>
+
+    <!-- ==========================================================
+         6. CONTACTO  (sección 2 de la guía, fila 6)
+         Requisito: formulario con al menos nombre, correo y mensaje,
+         más un botón de envío. No necesita funcionar de verdad,
+         solo estar bien estructurado con <form>, <label> e <input>.
+    =========================================================== -->
+    <section id="contacto">
+      <h2>Haz tu Reserva</h2>
+      <form>
+        <label for="nombre">Nombre completo</label>
+        <input type="text" id="nombre" name="nombre">
+
+        <label for="correo">Correo electrónico</label>
+        <input type="email" id="correo" name="correo">
+
+        <label for="mensaje">Detalles de la reserva (Fecha, hora y número de personas)</label>
+        <textarea id="mensaje" name="mensaje" rows="5"></textarea>
+
+        <button type="submit">Reservar Mesa</button>
+      </form>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       7. FOOTER  (sección 2 de la guía, fila 7)
+       Requisito: datos de contacto o derechos de autor + enlaces
+       a redes sociales.
+  ============================================================= -->
+  <footer>
+    <p>&copy; 2026 Sabor Marino. Todos los derechos reservados.</p>
+    <ul class="redes">
+      <li><a href="#">Facebook</a></li>
+      <li><a href="#">Instagram</a></li>
+      <li><a href="#">LinkedIn</a></li>
+    </ul>
+  </footer>
+
+</body>
+</html>
